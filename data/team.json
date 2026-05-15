@@ -1,0 +1,14 @@
+{
+  "atual": "u1",
+  "envolvidosIniciais": ["u2", "u3"],
+  "membros": [
+    { "id": "u1", "nome": "Lucas Bermudes",    "ini": "LB" },
+    { "id": "u2", "nome": "Amanda Silva",       "ini": "AS" },
+    { "id": "u3", "nome": "Carolina Souza",     "ini": "CS" },
+    { "id": "u4", "nome": "Agente (IA)",        "ini": "AI" },
+    { "id": "u5", "nome": "Rafael Torres",      "ini": "RT" },
+    { "id": "u6", "nome": "Pedro Martins",      "ini": "PM" },
+    { "id": "u7", "nome": "Diego Alves",        "ini": "DA" },
+    { "id": "u8", "nome": "Isabela Costa",      "ini": "IC" }
+  ]
+}
