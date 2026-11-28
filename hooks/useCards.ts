@@ -20,7 +20,7 @@ export function tempoNaColunaAtual(card: Card): Date {
 }
 
 /** Card está "expirado" se está numa coluna monitorada
- *  há mais que TEMPO_LIMITE_MIN minutos sem ser movido. */
+ * há mais que TEMPO_LIMITE_MIN minutos sem ser movido. */
 export function cardExpirado(card: Card, agora: number = Date.now()): boolean {
   if (!COLUNAS_MONITORADAS.includes(card.coluna)) return false;
   const entrada = tempoNaColunaAtual(card);
@@ -51,7 +51,7 @@ export function useCards() {
   }, []);
 
   /** Persiste no storage e atualiza o state. Receber o novo array é
-   *  obrigatório — não fazemos diff aqui. */
+   * obrigatório — não fazemos diff aqui. */
   const persistir = useCallback((novos: Card[]) => {
     storeCards.salvar(novos);
     setCards(novos);
@@ -90,6 +90,7 @@ export function useCards() {
         const agora = isoCurto();
         const fechouAgora =
           colunaDestino === "concluido" || colunaDestino === "cancelado";
+
         return {
           ...card,
           coluna: colunaDestino,
@@ -181,12 +182,16 @@ export function useCards() {
   const transferirChamadoMock = useCallback(() => {
     const t = TEMPLATES[Math.floor(Math.random() * TEMPLATES.length)];
     const agora = isoCurto();
+
     setCards((atuais) => {
       const novoNumero = "#" + String(1290 + atuais.length).padStart(4, "0");
       const novoCard: Card = {
         id: "ch" + Date.now(),
         numero: novoNumero,
-        cliente: { ...t.cliente, idCliente: "auto-" + Date.now().toString(36) },
+        cliente: {
+          ...t.cliente,
+          idCliente: "auto-" + Date.now().toString(36),
+        },
         titulo: t.titulo,
         detalhamento: t.descricao,
         descricao: t.descricao,
@@ -213,6 +218,7 @@ export function useCards() {
           },
         ],
       };
+
       const arr = [novoCard, ...atuais];
       storeCards.salvar(arr);
       return arr;
@@ -221,7 +227,7 @@ export function useCards() {
 
   return {
     cards,
-    tickSla, // só pra forçar rerender em quem usa cardExpirado
+    tickSla,
     persistir,
     updateCard,
     addCard,

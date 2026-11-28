@@ -1,5 +1,5 @@
 // ════════════════════════════════════════════════════════════════════
-// Tipos centrais do Kanban CRM
+// Tipos centrais do Sistema de Gestão de Atendimentos
 // ════════════════════════════════════════════════════════════════════
 
 export interface Usuario {
@@ -72,6 +72,7 @@ export interface CategoriaArvore {
   subcategoria: string | null;
   motivos: MotivoArvore[];
 }
+
 export interface TipoArvore {
   tipo: "Problema" | "Dúvida" | "Solicitação" | string;
   categorias: CategoriaArvore[];
@@ -79,17 +80,20 @@ export interface TipoArvore {
 
 // ── Conversas ───────────────────────────────────────────────────────
 export type TipoMensagem = "system" | "cliente" | "atendente" | "ia";
+
 export interface MidiaImagem {
   tipo: "image";
   url: string;
   caption?: string;
 }
+
 export interface MidiaDocumento {
   tipo: "documento";
   url: string;
   nomeArquivo?: string;
   tamanho?: string;
 }
+
 export type Midia =
   | MidiaImagem
   | MidiaDocumento
@@ -102,6 +106,7 @@ export interface Mensagem {
   autor?: string;
   midia?: Midia;
 }
+
 export interface Conversa {
   abertura: string;
   mensagens: Mensagem[];

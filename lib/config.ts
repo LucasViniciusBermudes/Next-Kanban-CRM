@@ -3,7 +3,7 @@
 // ════════════════════════════════════════════════════════════════════
 
 /** Tempo (em minutos) que um chamado pode ficar nas colunas monitoradas
- *  antes de começar a piscar vermelho. */
+ * antes de começar a piscar vermelho. */
 export const TEMPO_LIMITE_MIN = 5;
 
 /** Colunas onde o SLA de tempo é monitorado. Hoje: só "Novo chamado". */
