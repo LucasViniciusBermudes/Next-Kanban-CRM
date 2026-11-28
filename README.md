@@ -1,130 +1,130 @@
-# Sistema de Gestão de Atendimentos
+# Customer Support Management System
 
-Sistema web desenvolvido para organizar e gerenciar chamados de suporte técnico por meio de um quadro Kanban interativo.
+A web application developed to organize and manage technical support tickets through an interactive Kanban board.
 
-A aplicação oferece recursos para gerenciamento de chamados, classificação de atendimentos, atribuição de analistas, acompanhamento de atividades e monitoramento de SLA, simulando o fluxo operacional de uma equipe de suporte técnico.
+The application provides features for ticket management, support request classification, analyst assignment, activity tracking, and SLA monitoring, simulating the operational workflow of a technical support team.
 
-**[Demonstração Online](https://next-kanban-crm.vercel.app/)** · **[Repositório GitHub](https://github.com/LucasViniciusBermudes/Next-Kanban-CRM)**
+**[Live Demo](https://next-kanban-crm.vercel.app/)** · **[GitHub Repository](https://github.com/LucasViniciusBermudes/Next-Kanban-CRM)**
 
-## Funcionalidades
+## Features
 
-### Gerenciamento de Chamados
+### Ticket Management
 
-- Visualização de chamados em um quadro Kanban.
-- Criação e edição de chamados.
-- Movimentação de chamados entre as etapas do atendimento.
-- Visualização de detalhes e informações dos clientes.
-- Acompanhamento dos responsáveis e envolvidos em cada chamado.
-- Histórico de alterações e movimentações na timeline.
+- View support tickets on a Kanban board.
+- Create and edit tickets.
+- Move tickets between support workflow stages.
+- View ticket details and customer information.
+- Track the analysts responsible for and involved in each ticket.
+- Review changes and movements through an activity timeline.
 
-### Classificação de Atendimentos
+### Support Request Classification
 
-- Classificação por tipo: Problema, Dúvida ou Solicitação.
-- Categorias, subcategorias e motivos organizados hierarquicamente.
-- Seleção de marcadores por meio de campos relacionados.
-- Validação da classificação antes da conclusão de um chamado.
+- Classify tickets by type: Issue, Question, or Request.
+- Organize categories, subcategories, and reasons hierarchically.
+- Select classification tags through dependent fields.
+- Validate ticket classification before completion.
 
-### Controle de Equipe
+### Team Management
 
-- Atribuição de analistas aos chamados.
-- Gerenciamento dos membros envolvidos.
-- Identificação do responsável atual.
-- Registro das atribuições no histórico do chamado.
+- Assign analysts to support tickets.
+- Manage team members involved in each ticket.
+- Identify the currently assigned analyst.
+- Record assignments in the ticket history.
 
-### Monitoramento e Indicadores
+### Monitoring and Metrics
 
-- Monitoramento do tempo de permanência dos chamados nas etapas configuradas.
-- Identificação visual de chamados que ultrapassam o limite de tempo definido.
-- Indicadores de atendimento por tipo de chamado.
-- Histórico de atividades para acompanhamento das operações.
+- Monitor how long tickets remain in configured workflow stages.
+- Visually identify tickets that exceed the configured time limit.
+- Display support metrics by ticket type.
+- Track activities through an operational history.
 
-### Simulação de Atendimento
+### Support Workflow Simulation
 
-- Geração de chamados de exemplo por meio de templates predefinidos.
-- Simulação de transferência de conversas para a fila de atendimento.
-- Dados fictícios para demonstrar o fluxo operacional sem depender de uma integração externa.
+- Generate sample tickets using predefined templates.
+- Simulate conversation transfers into the support queue.
+- Use fictional data to demonstrate the workflow without requiring external integrations.
 
-## Tecnologias
+## Technologies
 
-| Tecnologia | Finalidade |
+| Technology | Purpose |
 |---|---|
-| Next.js 14 | Framework React e estrutura da aplicação |
-| React 18 | Construção da interface e gerenciamento de componentes |
-| TypeScript | Tipagem estática e organização do código |
-| CSS | Estilização e layout responsivo |
-| LocalStorage | Persistência local de sessões e chamados |
-| JSON | Armazenamento de dados estáticos e configurações |
+| Next.js 14 | React framework and application structure |
+| React 18 | User interface development and component management |
+| TypeScript | Static typing and code organization |
+| CSS | Styling and responsive layouts |
+| LocalStorage | Local persistence of sessions and tickets |
+| JSON | Static data and configuration storage |
 
-## Arquitetura
+## Architecture
 
-A aplicação foi estruturada para separar a interface, as regras de negócio, o gerenciamento de estado e os dados estáticos.
+The application is structured to separate the user interface, business logic, state management, and static data.
 
-Essa organização facilita a manutenção e permite evoluir funcionalidades sem concentrar toda a lógica nos componentes visuais.
+This organization makes maintenance easier and allows features to evolve without concentrating all application logic inside visual components.
 
-### Gerenciamento de Estado
+### State Management
 
-Os hooks personalizados centralizam as principais operações da aplicação.
+Custom hooks centralize the application's main operations.
 
 **`useAuth.ts`**
 
-Responsável pelo fluxo de autenticação demonstrativo, gerenciamento de sessão e operações de login e logout.
+Responsible for the demonstration authentication flow, session management, and login and logout operations.
 
 **`useCards.ts`**
 
-Centraliza o gerenciamento dos chamados, incluindo:
+Centralizes ticket management, including:
 
-1. Carregamento dos chamados armazenados.
-2. Criação e edição de registros.
-3. Movimentação entre colunas.
-4. Atribuição de analistas.
-5. Atualização dos marcadores de classificação.
-6. Registro de eventos na timeline.
-7. Monitoramento do tempo de permanência nas etapas configuradas.
+1. Loading stored tickets.
+2. Creating and editing records.
+3. Moving tickets between Kanban columns.
+4. Assigning analysts.
+5. Updating classification tags.
+6. Recording events in the activity timeline.
+7. Monitoring how long tickets remain in configured workflow stages.
 
-### Persistência de Dados
+### Data Persistence
 
-A aplicação utiliza o LocalStorage para manter as informações entre sessões do navegador.
+The application uses LocalStorage to preserve information between browser sessions.
 
-O acesso ao armazenamento dos chamados é centralizado em `lib/storeCards.ts`, evitando que os componentes precisem manipular diretamente os dados persistidos.
+Access to ticket storage is centralized in `lib/storeCards.ts`, preventing components from directly manipulating persisted data.
 
-As chaves de armazenamento são centralizadas em `lib/config.ts`, facilitando futuras alterações na estratégia de persistência.
+Storage keys are centralized in `lib/config.ts`, making future changes to the persistence strategy easier.
 
-### Organização dos Dados
+### Data Organization
 
-Os dados estáticos são separados dos componentes e das regras de negócio.
+Static data is separated from components and business logic.
 
-Os arquivos JSON em `data/` armazenam informações como:
+JSON files in the `data/` directory store information such as:
 
-- Usuários de demonstração.
-- Colunas do Kanban.
-- Tags disponíveis.
-- Configurações da equipe.
-- Árvore de classificação.
-- Templates de transferência.
-- Dados de clientes e conversas de exemplo.
+- Demo users.
+- Kanban columns.
+- Available tags.
+- Team configurations.
+- Classification hierarchy.
+- Transfer templates.
+- Sample customer and conversation data.
 
-Essa abordagem permite modificar dados e configurações sem precisar alterar a lógica principal da aplicação.
+This approach allows data and configuration changes without modifying the application's core logic.
 
-## Regras de Negócio
+## Business Rules
 
-O sistema implementa regras para representar um fluxo de atendimento técnico:
+The system implements business rules to represent a technical support workflow:
 
-- **Monitoramento de SLA:** chamados que permanecem além do limite configurado em uma coluna monitorada recebem indicação visual.
-- **Atribuição de analista:** movimentações podem exigir a definição de um responsável, conforme as regras do fluxo.
-- **Classificação obrigatória:** chamados precisam ter os marcadores essenciais preenchidos antes de serem concluídos.
-- **Histórico de atividades:** alterações importantes são registradas na timeline de cada chamado.
-- **Transferência simulada:** templates predefinidos permitem reproduzir a chegada de novos atendimentos à fila.
+- **SLA Monitoring:** Tickets that remain in a monitored column beyond the configured time limit receive a visual warning.
+- **Analyst Assignment:** Ticket movements may require an assigned analyst, depending on the workflow rules.
+- **Required Classification:** Tickets must have the essential classification tags filled in before they can be completed.
+- **Activity History:** Important changes are recorded in each ticket's timeline.
+- **Simulated Transfers:** Predefined templates allow the simulation of new support requests entering the queue.
 
-Os limites de tempo, colunas monitoradas e cores de classificação são centralizados em `lib/config.ts`.
+Time limits, monitored columns, and classification colors are centralized in `lib/config.ts`.
 
 ## Getting Started
 
-### Pré-requisitos
+### Prerequisites
 
-- Node.js 18.17 ou superior
+- Node.js 18.17 or higher
 - npm
 
-### 1. Clone o repositório
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/LucasViniciusBermudes/Next-Kanban-CRM.git
@@ -132,36 +132,36 @@ git clone https://github.com/LucasViniciusBermudes/Next-Kanban-CRM.git
 cd Next-Kanban-CRM
 ```
 
-### 2. Instale as dependências
+### 2. Install dependencies
 
 ```bash
 npm install
 ```
 
-### 3. Execute a aplicação
+### 3. Run the application
 
 ```bash
 npm run dev
 ```
 
-Acesse a aplicação em:
+Open the application at:
 
 ```text
 http://localhost:3000
 ```
 
-### Usuários de demonstração
+### Demo Accounts
 
-O projeto possui usuários predefinidos no arquivo `data/usuarios.json`.
+The project includes predefined demo users in the `data/usuarios.json` file.
 
-| Usuário | Senha | Perfil |
+| Username | Password | Role |
 |---|---|---|
-| `admin` | `admin` | Administrador |
-| `lucas` | `lucas123` | Analista |
+| `admin` | `admin` | Administrator |
+| `lucas` | `lucas123` | Analyst |
 
-**Observação:** a autenticação é demonstrativa. As credenciais são armazenadas em JSON e não devem ser utilizadas em um ambiente de produção.
+**Note:** Authentication is implemented for demonstration purposes. Credentials are stored in JSON and should not be used in a production environment.
 
-## Estrutura do Projeto
+## Project Structure
 
 ```text
 Next-Kanban-CRM/
@@ -210,20 +210,20 @@ Next-Kanban-CRM/
 └── tsconfig.json
 ```
 
-## Evolução da Arquitetura
+## Architecture Evolution
 
-A estrutura atual foi preparada para permitir uma futura migração para uma solução com persistência centralizada e autenticação adequada.
+The current structure was designed to support a future migration to a solution with centralized data persistence and proper authentication.
 
-Os principais pontos de evolução estão isolados:
+The main areas for future improvements are isolated:
 
-- **Autenticação:** substituir a validação demonstrativa em `lib/auth.ts` por um serviço de autenticação.
-- **Persistência:** substituir a implementação de `lib/storeCards.ts` por operações em um banco de dados.
-- **Dados:** migrar os arquivos JSON de configuração para estruturas gerenciáveis no backend.
+- **Authentication:** Replace the demonstration authentication logic in `lib/auth.ts` with a dedicated authentication service.
+- **Persistence:** Replace the implementation in `lib/storeCards.ts` with database operations.
+- **Data Management:** Migrate JSON configuration files to backend-managed data structures.
 
-Essa separação reduz o acoplamento entre a interface e a camada de armazenamento.
+This separation reduces coupling between the user interface and the data storage layer.
 
-## Sobre o Projeto
+## About the Project
 
-Este projeto foi desenvolvido como uma aplicação prática para explorar o desenvolvimento de sistemas de gerenciamento, organização de estado, componentização e implementação de regras de negócio utilizando o ecossistema Next.js.
+This project was developed as a practical application to explore system development, state management, component-based architecture, and business rule implementation using the Next.js ecosystem.
 
-O foco foi construir uma aplicação que reproduzisse um fluxo de atendimento técnico, com gerenciamento de chamados, acompanhamento de atividades e organização de equipes em uma interface Kanban.
+The main goal was to build an application that simulates a technical support workflow, combining ticket management, activity tracking, and team organization through a Kanban interface.
