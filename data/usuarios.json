@@ -1,0 +1,26 @@
+[
+  {
+    "usuario": "admin",
+    "senha": "admin",
+    "nome": "Administrador",
+    "papel": "admin"
+  },
+  {
+    "usuario": "lucas",
+    "senha": "lucas123",
+    "nome": "Lucas Bermudes",
+    "papel": "analista"
+  },
+  {
+    "usuario": "carolina",
+    "senha": "carolina123",
+    "nome": "Carolina Souza",
+    "papel": "admin"
+  },
+  {
+    "usuario": "amanda",
+    "senha": "amanda123",
+    "nome": "Amanda Silva",
+    "papel": "admin"
+  }
+]

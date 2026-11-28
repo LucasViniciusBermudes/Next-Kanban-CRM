@@ -1,0 +1,268 @@
+[
+  {
+    "tipo": "Problema",
+    "categorias": [
+      {
+        "categoria": "Autenticação e Perfil",
+        "subcategoria": null,
+        "motivos": [
+          { "motivo": "Falha ao acessar o painel", "sla": "2-4h", "observacao": null },
+          { "motivo": "Sessão encerrada inesperadamente", "sla": "2-4h", "observacao": null },
+          { "motivo": "Perfil não carrega informações", "sla": "2-4h", "observacao": null },
+          { "motivo": "Erro ao atualizar credenciais", "sla": "2-4h", "observacao": null },
+          { "motivo": "Conta desativada sem solicitação", "sla": "2-4h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Faturamento e Pagamentos",
+        "subcategoria": null,
+        "motivos": [
+          { "motivo": "Valor cobrado incorretamente", "sla": "2-4h", "observacao": null },
+          { "motivo": "Pagamento não identificado no sistema", "sla": "2-4h", "observacao": null },
+          { "motivo": "Fatura gerada em duplicidade", "sla": "2-4h", "observacao": null },
+          { "motivo": "Desconto não aplicado", "sla": "2-4h", "observacao": null },
+          { "motivo": "Cobrança indevida no cartão", "sla": "2-4h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Disparos",
+        "subcategoria": "Campanha",
+        "motivos": [
+          { "motivo": "Campanha não disparou", "sla": "2-4h", "observacao": "Aplica-se a todos os canais: E-mail, Push, Voz, Chat" },
+          { "motivo": "Destinatário específico não recebeu", "sla": "2-4h", "observacao": "Aplica-se a todos os canais: E-mail, Push, Voz, Chat" },
+          { "motivo": "Chamada retornou sem resposta", "sla": "2-4h", "observacao": "Aplica-se a todos os canais: E-mail, Push, Voz, Chat" },
+          { "motivo": "Custo divergente do esperado", "sla": "2-4h", "observacao": "Aplica-se a todos os canais: E-mail, Push, Voz, Chat" },
+          { "motivo": "Disparo repetido para o mesmo contato", "sla": "2-4h", "observacao": "Aplica-se a todos os canais: E-mail, Push, Voz, Chat" },
+          { "motivo": "Disparo executado sem débito de saldo", "sla": "2-4h", "observacao": "Aplica-se a todos os canais: E-mail, Push, Voz, Chat" },
+          { "motivo": "Status da campanha desatualizado", "sla": "2-4h", "observacao": "Aplica-se a todos os canais: E-mail, Push, Voz, Chat" },
+          { "motivo": "Relatório com dados divergentes", "sla": "2-4h", "observacao": "Aplica-se a todos os canais: E-mail, Push, Voz, Chat" },
+          { "motivo": "Conteúdo rejeitado por filtro de conformidade", "sla": "2-4h", "observacao": "Aplica-se a todos os canais: E-mail, Push, Voz, Chat" }
+        ]
+      },
+      {
+        "categoria": "Disparos",
+        "subcategoria": "Automação",
+        "motivos": [
+          { "motivo": "Fluxo não inicia ou travou na execução", "sla": "2-4h", "observacao": null },
+          { "motivo": "Falha em etapa específica do fluxo", "sla": "2-4h", "observacao": null },
+          { "motivo": "Não consigo publicar o fluxo", "sla": "2-4h", "observacao": null },
+          { "motivo": "Não consigo editar o fluxo", "sla": "2-4h", "observacao": null },
+          { "motivo": "Canal não envia dentro do fluxo (E-mail / Push / Voz / Chat)", "sla": "2-4h", "observacao": null },
+          { "motivo": "Conector externo com falha", "sla": "2-4h", "observacao": null },
+          { "motivo": "Canal de comunicação desconectado", "sla": "2-4h", "observacao": null },
+          { "motivo": "Relatório do fluxo com inconsistências", "sla": "2-4h", "observacao": null },
+          { "motivo": "Custo inesperado gerado pelo fluxo", "sla": "2-4h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Reembolsos e Abonos",
+        "subcategoria": null,
+        "motivos": [
+          { "motivo": "Estorno aprovado não creditado na conta", "sla": "2-4h", "observacao": null },
+          { "motivo": "Crédito bônus não aplicado", "sla": "2-4h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Segmentos",
+        "motivos": [
+          { "motivo": "Erro no carregamento de segmento (retornou zero contatos)", "sla": "2-4h", "observacao": null },
+          { "motivo": "Falha na importação de arquivo (formato inválido)", "sla": "2-4h", "observacao": null },
+          { "motivo": "Não consigo associar etiqueta ao segmento", "sla": "2-4h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Lista de Exclusão",
+        "motivos": [
+          { "motivo": "Lista de exclusão não está sendo respeitada", "sla": "2-4h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Etiquetas",
+        "motivos": [
+          { "motivo": "Erro ao criar etiqueta", "sla": "2-4h", "observacao": null },
+          { "motivo": "Contato não recebe etiqueta corretamente", "sla": "2-4h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Operações em Lote",
+        "motivos": [
+          { "motivo": "Falha ao aplicar etiqueta em lote", "sla": "2-4h", "observacao": null },
+          { "motivo": "Falha ao remover etiqueta em lote", "sla": "2-4h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Conectores e API",
+        "subcategoria": "API REST",
+        "motivos": [
+          { "motivo": "Erro na chamada de endpoint", "sla": "2-4h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Conectores e API",
+        "subcategoria": "Eventos",
+        "motivos": [
+          { "motivo": "Evento não mapeado na integração nativa", "sla": "2-4h", "observacao": null },
+          { "motivo": "Notificação configurada mas não está chegando", "sla": "2-4h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Assinaturas",
+        "subcategoria": null,
+        "motivos": [
+          { "motivo": "Plano cobrado incorretamente", "sla": "2-4h", "observacao": null },
+          { "motivo": "Suspensão não processada após cancelamento", "sla": "2-4h", "observacao": null }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "Dúvida",
+    "categorias": [
+      {
+        "categoria": "Autenticação e Perfil",
+        "subcategoria": null,
+        "motivos": [
+          { "motivo": "Políticas de privacidade e termos de uso", "sla": "4h-8h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Disparos",
+        "subcategoria": "Campanha",
+        "motivos": [
+          { "motivo": "Como funciona o disparo em campanha (E-mail / Push / Voz / Chat)", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Como interpretar o relatório de campanha", "sla": "4h-8h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Disparos",
+        "subcategoria": "Automação",
+        "motivos": [
+          { "motivo": "Como configurar uma etapa do fluxo", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Como utilizar um conector dentro do fluxo", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Como interpretar o relatório de automação", "sla": "4h-8h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Segmentos",
+        "motivos": [
+          { "motivo": "Por que o segmento reduziu após a limpeza de contatos?", "sla": "4h-8h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Lista de Exclusão",
+        "motivos": [
+          { "motivo": "Como adicionar contatos à lista de exclusão", "sla": "4h-8h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Envio Internacional",
+        "motivos": [
+          { "motivo": "A plataforma suporta envio para contatos internacionais?", "sla": "4h-8h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Conectores e API",
+        "subcategoria": "API REST",
+        "motivos": [
+          { "motivo": "Dúvidas gerais sobre uso da API", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Onde encontro a documentação técnica?", "sla": "4h-8h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Assinaturas",
+        "subcategoria": null,
+        "motivos": [
+          { "motivo": "Quais recursos estão incluídos no plano atual", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Diferença entre os planos disponíveis", "sla": "4h-8h", "observacao": null }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "Solicitação",
+    "categorias": [
+      {
+        "categoria": "Autenticação e Perfil",
+        "subcategoria": null,
+        "motivos": [
+          { "motivo": "Criar nova conta", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Criar conta via integração", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Reativação de conta suspensa", "sla": "4h-8h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Faturamento e Pagamentos",
+        "subcategoria": null,
+        "motivos": [
+          { "motivo": "Conversão de saldo", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Transferência de saldo entre contas", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Aquisição de créditos adicionais", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Habilitar modalidade pós-pago", "sla": "4h-8h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Disparos",
+        "subcategoria": null,
+        "motivos": [
+          { "motivo": "Montagem de campanha para cliente", "sla": "4h-8h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Reembolsos e Abonos",
+        "subcategoria": null,
+        "motivos": [
+          { "motivo": "Solicitar estorno — falha no disparo ou plataforma", "sla": "72h", "observacao": null },
+          { "motivo": "Solicitar estorno — cobrança de assinatura (períodos não utilizados)", "sla": "72h", "observacao": null },
+          { "motivo": "Emissão de nota fiscal", "sla": "72h", "observacao": null },
+          { "motivo": "Reenvio de nota fiscal", "sla": "72h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Lista de Exclusão",
+        "motivos": [
+          { "motivo": "Adicionar contato à lista de exclusão", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Remover contato da lista de exclusão", "sla": "4h-8h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Segmentos",
+        "motivos": [
+          { "motivo": "Habilitar envio para contatos internacionais", "sla": "72h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Conectores e API",
+        "subcategoria": "API REST",
+        "motivos": [
+          { "motivo": "Criar credenciais de acesso à API", "sla": "4h-8h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Conectores e API",
+        "subcategoria": "Eventos",
+        "motivos": [
+          { "motivo": "Mapear novo conector (ferramenta ainda não disponível na plataforma)", "sla": "12-48h", "observacao": null }
+        ]
+      },
+      {
+        "categoria": "Assinaturas",
+        "subcategoria": null,
+        "motivos": [
+          { "motivo": "Upgrade de plano", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Downgrade de plano", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Cancelamento de assinatura", "sla": "4h-8h", "observacao": null },
+          { "motivo": "Liberação de plano cortesia", "sla": "4h-8h", "observacao": null }
+        ]
+      }
+    ]
+  }
+]

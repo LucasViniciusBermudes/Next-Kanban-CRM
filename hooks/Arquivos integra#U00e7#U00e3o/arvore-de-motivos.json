@@ -1,0 +1,269 @@
+[
+  {
+    "tipo": "Problema",
+    "categorias": [
+      {
+        "categoria": "Autenticação e Perfil",
+        "subcategoria": null,
+        "motivos": [
+          "Falha ao acessar o painel",
+          "Sessão encerrada inesperadamente",
+          "Perfil não carrega informações",
+          "Erro ao atualizar credenciais",
+          "Conta desativada sem solicitação"
+        ]
+      },
+      {
+        "categoria": "Faturamento e Pagamentos",
+        "subcategoria": null,
+        "motivos": [
+          "Valor cobrado incorretamente",
+          "Pagamento não identificado no sistema",
+          "Fatura gerada em duplicidade",
+          "Desconto não aplicado",
+          "Cobrança indevida no cartão"
+        ]
+      },
+      {
+        "categoria": "Disparos",
+        "subcategoria": "Campanha",
+        "nota": "Aplica-se a todos os canais: E-mail, Push, Voz, Chat",
+        "motivos": [
+          "Campanha não disparou",
+          "Destinatário específico não recebeu",
+          "Chamada retornou sem resposta",
+          "Custo divergente do esperado",
+          "Disparo repetido para o mesmo contato",
+          "Disparo executado sem débito de saldo",
+          "Status da campanha desatualizado",
+          "Relatório com dados divergentes",
+          "Conteúdo rejeitado por filtro de conformidade"
+        ]
+      },
+      {
+        "categoria": "Disparos",
+        "subcategoria": "Automação",
+        "motivos": [
+          "Fluxo não inicia ou travou na execução",
+          "Falha em etapa específica do fluxo",
+          "Não consigo publicar o fluxo",
+          "Não consigo editar o fluxo",
+          "Canal não envia dentro do fluxo (E-mail / Push / Voz / Chat)",
+          "Conector externo com falha",
+          "Canal de comunicação desconectado",
+          "Relatório do fluxo com inconsistências",
+          "Custo inesperado gerado pelo fluxo"
+        ]
+      },
+      {
+        "categoria": "Reembolsos e Abonos",
+        "subcategoria": null,
+        "motivos": [
+          "Estorno aprovado não creditado na conta",
+          "Crédito bônus não aplicado"
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Segmentos",
+        "motivos": [
+          "Erro no carregamento de segmento (retornou zero contatos)",
+          "Falha na importação de arquivo (formato inválido)",
+          "Não consigo associar etiqueta ao segmento"
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Lista de Exclusão",
+        "motivos": [
+          "Lista de exclusão não está sendo respeitada"
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Etiquetas",
+        "motivos": [
+          "Erro ao criar etiqueta",
+          "Contato não recebe etiqueta corretamente"
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Operações em Lote",
+        "motivos": [
+          "Falha ao aplicar etiqueta em lote",
+          "Falha ao remover etiqueta em lote"
+        ]
+      },
+      {
+        "categoria": "Conectores e API",
+        "subcategoria": "API REST",
+        "motivos": [
+          "Erro na chamada de endpoint"
+        ]
+      },
+      {
+        "categoria": "Conectores e API",
+        "subcategoria": "Eventos",
+        "motivos": [
+          "Evento não mapeado na integração nativa",
+          "Notificação configurada mas não está chegando"
+        ]
+      },
+      {
+        "categoria": "Assinaturas",
+        "subcategoria": null,
+        "motivos": [
+          "Plano cobrado incorretamente",
+          "Suspensão não processada após cancelamento"
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "Dúvida",
+    "categorias": [
+      {
+        "categoria": "Autenticação e Perfil",
+        "subcategoria": null,
+        "motivos": [
+          "Políticas de privacidade e termos de uso"
+        ]
+      },
+      {
+        "categoria": "Disparos",
+        "subcategoria": "Campanha",
+        "motivos": [
+          "Como funciona o disparo em campanha (E-mail / Push / Voz / Chat)",
+          "Como interpretar o relatório de campanha"
+        ]
+      },
+      {
+        "categoria": "Disparos",
+        "subcategoria": "Automação",
+        "motivos": [
+          "Como configurar uma etapa do fluxo",
+          "Como utilizar um conector dentro do fluxo",
+          "Como interpretar o relatório de automação"
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Segmentos",
+        "motivos": [
+          "Por que o segmento reduziu após a limpeza de contatos?"
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Lista de Exclusão",
+        "motivos": [
+          "Como adicionar contatos à lista de exclusão"
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Envio Internacional",
+        "motivos": [
+          "A plataforma suporta envio para contatos internacionais?"
+        ]
+      },
+      {
+        "categoria": "Conectores e API",
+        "subcategoria": "API REST",
+        "motivos": [
+          "Dúvidas gerais sobre uso da API",
+          "Onde encontro a documentação técnica?"
+        ]
+      },
+      {
+        "categoria": "Assinaturas",
+        "subcategoria": null,
+        "motivos": [
+          "Quais recursos estão incluídos no plano atual",
+          "Diferença entre os planos disponíveis"
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "Solicitação",
+    "categorias": [
+      {
+        "categoria": "Autenticação e Perfil",
+        "subcategoria": null,
+        "motivos": [
+          "Criar nova conta",
+          "Criar conta via integração",
+          "Reativação de conta suspensa"
+        ]
+      },
+      {
+        "categoria": "Faturamento e Pagamentos",
+        "subcategoria": null,
+        "motivos": [
+          "Conversão de saldo",
+          "Transferência de saldo entre contas",
+          "Aquisição de créditos adicionais",
+          "Habilitar modalidade pós-pago"
+        ]
+      },
+      {
+        "categoria": "Disparos",
+        "subcategoria": null,
+        "motivos": [
+          "Montagem de campanha para cliente"
+        ]
+      },
+      {
+        "categoria": "Reembolsos e Abonos",
+        "subcategoria": null,
+        "motivos": [
+          "Solicitar estorno — falha no disparo ou plataforma",
+          "Solicitar estorno — cobrança de assinatura (períodos não utilizados)",
+          "Emissão de nota fiscal",
+          "Reenvio de nota fiscal"
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Lista de Exclusão",
+        "motivos": [
+          "Adicionar contato à lista de exclusão",
+          "Remover contato da lista de exclusão"
+        ]
+      },
+      {
+        "categoria": "Gestão de Contatos",
+        "subcategoria": "Segmentos",
+        "motivos": [
+          "Habilitar envio para contatos internacionais"
+        ]
+      },
+      {
+        "categoria": "Conectores e API",
+        "subcategoria": "API REST",
+        "motivos": [
+          "Criar credenciais de acesso à API"
+        ]
+      },
+      {
+        "categoria": "Conectores e API",
+        "subcategoria": "Eventos",
+        "motivos": [
+          "Mapear novo conector (ferramenta ainda não disponível na plataforma)"
+        ]
+      },
+      {
+        "categoria": "Assinaturas",
+        "subcategoria": null,
+        "motivos": [
+          "Upgrade de plano",
+          "Downgrade de plano",
+          "Cancelamento de assinatura",
+          "Liberação de plano cortesia"
+        ]
+      }
+    ]
+  }
+]
